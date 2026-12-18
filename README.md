@@ -94,9 +94,9 @@ A web-based shopping application with product browsing and a user-friendly inter
 
 💻 **GitHub:** [PuntharaThirani](https://github.com/PuntharaThirani)
 
-💼 **LinkedIn:** Add your LinkedIn profile URL
+💼 **LinkedIn:** [Punthara Thirani](https://www.linkedin.com/in/punthara-thirani-449776265/)
 
-📧 **Email:** Add your professional email address
+📧 **Email:** [puntharathirani@gmail.com](mailto:puntharathirani@gmail.com)
 
 ---
 
