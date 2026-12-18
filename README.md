@@ -50,11 +50,19 @@ I enjoy building practical applications, developing user-friendly web solutions,
 
 ## 🚀 Featured Projects
 
-### 🩺 Urinary Stone Detection & Diagnosis Support System
+### ### 🩺 Urinary Stone Detection & Diagnosis Support System
 
-An intelligent X-ray analysis system using deep learning to detect urinary stones and support medical diagnosis through AI-generated results reviewed by doctors.
+An individual final-year project focused on developing an AI-powered system for detecting urinary stones from X-ray images and supporting medical diagnosis through automated image analysis and report generation.
 
-**Technologies:** Python, YOLOv8, EfficientNet-B0, React, Node.js, MongoDB
+**Project Type:** Individual Final Year Project
+
+**Technologies:** React.js, Node.js, MongoDB, Python, YOLOv8
+
+- Engineered an AI-powered urinary stone detection system by integrating YOLOv8 with a full-stack web application.
+- Developed three core application workflows: user authentication, patient management, and automated report generation.
+- Integrated AI-based medical image analysis to support the diagnostic workflow.
+
+🔗 **[View Repository](https://github.com/PuntharaThirani/Urinary-Stone-Detection)**
 
 ### 🏦 Banking Transaction Error Management System
 
@@ -62,17 +70,31 @@ A web-based banking application that manages customer accounts, deposits, withdr
 
 **Technologies:** PHP, MySQL, HTML, CSS, Bootstrap
 
-### 🚆 Sri Lanka Advanced Train Ecosystem (SLATE)
+##### 🛋️ Visionary Interiors – Furniture Visualization Platform
 
-A railway management and passenger service platform designed to improve railway-related services and user experience.
+A group project focused on creating an interactive furniture visualization platform that allows users to design and customize room layouts using a 2D room builder.
 
-**Technologies:** React, Node.js, MongoDB, Socket.io, Google Maps API
+**Technologies:** React.js, Vite, Tailwind CSS, React Three Fiber, Three.js, Supabase
 
-### 🛒 E-Commerce Web Application
+- Developed an interactive 2D room builder with drag-and-drop furniture positioning, resizing, and rotation.
+- Integrated a furniture catalogue with category-based filtering.
+- Implemented undo/redo functionality for room design editing.
 
-A web-based shopping application with product browsing and a user-friendly interface.
+🔗 **[View Repository](https://github.com/PuntharaThirani/HCI_Group111)**
 
-**Technologies:** HTML5, CSS3, JavaScript
+### ### 🏨 Hotel Room Reservation Management System
+
+A group project focused on developing a hotel room reservation management system with responsive interfaces and facilities management functionality.
+
+**Role:** Frontend Developer
+
+**Technologies:** React.js, PHP, MySQL, JavaScript
+
+- Developed responsive user interfaces for the hotel reservation management system.
+- Implemented facilities management modules with CRUD functionality.
+- Integrated frontend components with RESTful APIs for dynamic data rendering.
+
+🔗 **[View Repository](https://github.com/Plymouth-University/coursework-group_31)
 
 ---
 
@@ -86,7 +108,9 @@ A web-based shopping application with product browsing and a user-friendly inter
 
 ## 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PuntharaThirani&theme=tokyo-night&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=PuntharaThirani&theme=tokyonight&hide_border=true)
+
+---
 
 ---
 
