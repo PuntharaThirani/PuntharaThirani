@@ -50,7 +50,7 @@ I enjoy building practical applications, developing user-friendly web solutions,
 
 ## 🚀 Featured Projects
 
-### ### 🩺 Urinary Stone Detection & Diagnosis Support System
+### 🩺 Urinary Stone Detection & Diagnosis Support System
 
 An individual final-year project focused on developing an AI-powered system for detecting urinary stones from X-ray images and supporting medical diagnosis through automated image analysis and report generation.
 
@@ -70,7 +70,7 @@ A web-based banking application that manages customer accounts, deposits, withdr
 
 **Technologies:** PHP, MySQL, HTML, CSS, Bootstrap
 
-##### 🛋️ Visionary Interiors – Furniture Visualization Platform
+### 🛋️ Visionary Interiors – Furniture Visualization Platform
 
 A group project focused on creating an interactive furniture visualization platform that allows users to design and customize room layouts using a 2D room builder.
 
@@ -82,7 +82,7 @@ A group project focused on creating an interactive furniture visualization platf
 
 🔗 **[View Repository](https://github.com/PuntharaThirani/HCI_Group111)**
 
-### ### 🏨 Hotel Room Reservation Management System
+### 🏨 Hotel Room Reservation Management System
 
 A group project focused on developing a hotel room reservation management system with responsive interfaces and facilities management functionality.
 
