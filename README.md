@@ -1,129 +1,125 @@
-# 👋 Hi, I'm Punthara Thirani!
+<div align="center">
 
-### 💻 Computer Science Graduate | Aspiring Software Engineer | Web Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=220&section=header&text=Punthara%20Thirani&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%E2%80%A2%20Web%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Games&descAlignY=58" width="100%" alt="Punthara Thirani" />
 
-🎓 **BSc (Hons) Computer Science**  
-🏫 University of Plymouth (UK) | NSBM Green University, Sri Lanka
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=600&lines=Computer+Science+Graduate;Aspiring+Software+Engineer;Full-Stack+Web+Developer;Always+learning%2C+always+building" alt="Typing introduction" />
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/punthara-thirani-449776265/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:puntharathirani@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PuntharaThirani)
 
-## 🌟 About Me
-
-I'm a Computer Science graduate passionate about software development, problem-solving, and exploring emerging technologies.
-
-I enjoy building practical applications, developing user-friendly web solutions, and continuously improving my technical knowledge.
-
-- 🔭 Exploring software development and building practical projects.
-- 🌱 Learning Artificial Intelligence, Machine Learning, and modern web technologies.
-- 💡 Interested in Software Engineering, Web Development, AI/ML, and Game Development.
-- 🎯 Focused on continuous learning and professional growth.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👩‍💻 whoami
 
-### 💻 Programming Languages
+```js
+const punthara = {
+  degree: "BSc (Hons) Computer Science",
+  university: "University of Plymouth (UK) | NSBM Green University",
+  builds: ["Full-stack web apps", "AI-powered tools"],
+  learning: ["AI / Machine Learning", "Modern web technologies"],
+  interests: ["Software Engineering", "Game Development"],
+  openTo: ["Junior software roles", "Freelance work"],
+};
+```
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+---
 
-### 🌐 Web Development
+## 🛠️ Tech Toolbox
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<div align="center">
 
-### 🗄️ Database & Tools
+**Languages**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,python,java,cs,php" alt="JavaScript, Python, Java, C#, PHP" />
+
+**Web & 3D**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,vite,threejs,html,css,tailwind,bootstrap" alt="React, Node.js, Vite, Three.js, HTML, CSS, Tailwind, Bootstrap" />
+
+**Data & Tools**
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,git,github,vscode" alt="MongoDB, MySQL, Supabase, Git, GitHub, VS Code" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🩺 Urinary Stone Detection & Diagnosis Support System
+> **Individual Final Year Project** · AI meets healthcare
 
-An individual final-year project focused on developing an AI-powered system for detecting urinary stones from X-ray images and supporting medical diagnosis through automated image analysis and report generation.
+An AI-powered system that detects urinary stones in X-ray images and supports diagnosis through automated image analysis and report generation.
 
-**Project Type:** Individual Final Year Project
+- 🔐 User authentication
+- 🗂️ Patient management
+- 📄 Automated report generation
 
-**Technologies:** React.js, Node.js, MongoDB, Python, YOLOv8
+`React.js` `Node.js` `MongoDB` `Python` `YOLOv8`
 
-- Engineered an AI-powered urinary stone detection system by integrating YOLOv8 with a full-stack web application.
-- Developed three core application workflows: user authentication, patient management, and automated report generation.
-- Integrated AI-based medical image analysis to support the diagnostic workflow.
+[**→ View Repository**](https://github.com/PuntharaThirani/Urinary-Stone-Detection)
 
-🔗 **[View Repository](https://github.com/PuntharaThirani/Urinary-Stone-Detection)**
+---
 
-### 🏦 Banking Transaction Error Management System
+### 🛋️ Visionary Interiors
+> **Group Project** · Design your room before you build it
 
-A web-based banking application that manages customer accounts, deposits, withdrawals, transfers, transaction history, and transaction error requests.
+A furniture visualization platform for designing and customizing room layouts.
 
-**Technologies:** PHP, MySQL, HTML, CSS, Bootstrap
+- 🖱️ Drag, drop, resize and rotate furniture in a 2D room builder
+- 🗃️ Category-based furniture catalogue
+- ↩️ Undo / redo
 
-### 🛋️ Visionary Interiors – Furniture Visualization Platform
+`React.js` `Vite` `Tailwind CSS` `React Three Fiber` `Three.js` `Supabase`
 
-A group project focused on creating an interactive furniture visualization platform that allows users to design and customize room layouts using a 2D room builder.
+[**→ View Repository**](https://github.com/PuntharaThirani/HCI_Group111)
 
-**Technologies:** React.js, Vite, Tailwind CSS, React Three Fiber, Three.js, Supabase
-
-- Developed an interactive 2D room builder with drag-and-drop furniture positioning, resizing, and rotation.
-- Integrated a furniture catalogue with category-based filtering.
-- Implemented undo/redo functionality for room design editing.
-
-🔗 **[View Repository](https://github.com/PuntharaThirani/HCI_Group111)**
+---
 
 ### 🏨 Hotel Room Reservation Management System
+> **Group Project** · Role: Frontend Developer
 
-A group project focused on developing a hotel room reservation management system with responsive interfaces and facilities management functionality.
+- 📱 Responsive user interfaces
+- 🧩 Facilities management with full CRUD
+- 🔌 RESTful API integration
 
-**Role:** Frontend Developer
+`React.js` `PHP` `MySQL` `JavaScript`
 
-**Technologies:** React.js, PHP, MySQL, JavaScript
-
-- Developed responsive user interfaces for the hotel reservation management system.
-- Implemented facilities management modules with CRUD functionality.
-- Integrated frontend components with RESTful APIs for dynamic data rendering.
-
-🔗 **[View Repository](https://github.com/Plymouth-University/coursework-group_31)
+[**→ View Repository**](https://github.com/Plymouth-University/coursework-group_31)
 
 ---
 
-## 📊 GitHub Statistics
+### 🏦 Banking Transaction Error Management System
+> Web-based banking application
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PuntharaThirani&show_icons=true&theme=tokyonight&hide_border=true)
+Manages accounts, deposits, withdrawals, transfers, transaction history and error requests.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PuntharaThirani&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=PuntharaThirani&theme=tokyonight&hide_border=true)
+`PHP` `MySQL` `HTML` `CSS` `Bootstrap`
 
 ---
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=PuntharaThirani&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuntharaThirani&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=PuntharaThirani&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
 ---
 
-## 📫 Connect With Me
+<div align="center">
 
-💻 **GitHub:** [PuntharaThirani](https://github.com/PuntharaThirani)
+### ✨ Keep Learning · Keep Building · Keep Growing ✨
 
-💼 **LinkedIn:** [Punthara Thirani](https://www.linkedin.com/in/punthara-thirani-449776265/)
+⭐ Thanks for visiting!
 
-📧 **Email:** [puntharathirani@gmail.com](mailto:puntharathirani@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=120&section=footer" width="100%" alt="" />
 
----
-
-⭐ Thank you for visiting my profile!
-
-✨ *Keep Learning | Keep Building | Keep Growing*
+</div>
