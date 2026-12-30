@@ -141,13 +141,22 @@ A web-based banking application designed to manage customer accounts, financial 
 
 ---
 
-### 🚆 5. Sri Lanka Advanced Train Ecosystem (SLATE)
 
-> **Web Application | Railway Services**
+### 🌌 5. AstroVerse – Astronomy Exploration & Learning Platform
 
-A railway-related web application designed to improve passenger experience and provide digital railway services.
+> **Individual Project | Space & Astronomy**
 
-**Technologies:** `React.js` `Node.js` `MongoDB`
+A futuristic astronomy exploration and learning platform designed to make discovering the universe more interactive and engaging.
+
+- 🌍 Explore the Solar System and discover planets.
+- 🪐 Explore interactive 3D planetary experiences.
+- 🔭 Discover astronomy content and space-related information.
+- 📰 Browse space news and NASA's Astronomy Picture of the Day (APOD).
+- 🧠 Test astronomy knowledge through interactive quizzes.
+- ⭐ Save favourite space discoveries.
+
+**Technologies:** `React.js` `Vite` `Supabase` `React Three Fiber` `Three.js` `NASA API`
+
 
 ---
 
